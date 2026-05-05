@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "title": "One Piece",
+    "genre": "Action, Adventure, Fantasy",
+    "description": "Ikuti petualangan Monkey D. Luffy dan krunya dalam pencarian harta karun terbesar di dunia, One Piece, untuk menjadi Raja Bajak Laut berikutnya.",
+    "image": "https://cdn.myanimelist.net/images/manga/2/253146.jpg"
+  },
+  {
+    "id": "2",
+    "title": "Jujutsu Kaisen",
+    "genre": "Action, Supernatural, Fantasy",
+    "description": "Yuji Itadori adalah seorang siswa SMA yang menelan jari kutukan kuat, Ryomen Sukuna. Ia kemudian bergabung dengan organisasi rahasia Jujutsu Sorcerer untuk membunuh Kutukan.",
+    "image": "https://myanimelist.net/images/manga/3/210341l.jpg"
+  },
+  {
+    "id": "3",
+    "title": "Naruto",
+    "genre": "Action, Adventure, Martial Arts",
+    "description": "Naruto Uzumaki, seorang ninja muda yang berusaha mendapatkan pengakuan dari teman-temannya dan juga bermimpi menjadi Hokage, pemimpin desanya.",
+    "image": "https://cdn.myanimelist.net/images/manga/3/249658.jpg"
+  },
+  {
+    "id": "4",
+    "title": "Attack on Titan",
+    "genre": "Action, Dark Fantasy, Drama",
+    "description": "Umat manusia hidup di dalam tembok raksasa yang melindungi mereka dari Titan, makhluk raksasa pemakan manusia. Eren Yeager bersumpah untuk memusnahkan semua Titan setelah kampung halamannya dihancurkan.",
+    "image": "https://myanimelist.net/images/manga/2/37846l.jpg"
+  },
+  {
+    "id": "5",
+    "title": "Demon Slayer",
+    "genre": "Action, Dark Fantasy, Martial Arts",
+    "description": "Tanjiro Kamado, seorang pemuda yang menjadi pembasmi iblis setelah keluarganya dibantai dan adik perempuannya, Nezuko, diubah menjadi iblis.",
+    "image": "https://myanimelist.net/images/manga/3/179023l.jpg"
+  },
+  {
+    "id": "6",
+    "title": "My Hero Academia",
+    "genre": "Action, Superhero, Comedy",
+    "description": "Di dunia di mana 80% populasinya memiliki kekuatan super (Quirk), Izuku Midoriya yang tidak memiliki Quirk bermimpi menjadi pahlawan hebat.",
+    "image": "https://cdn.myanimelist.net/images/manga/1/209370.jpg"
+  }
+]
